@@ -1,0 +1,15 @@
+# Maven build output — fat jar is 183MB, no need to push it
+target/
+dependency-reduced-pom.xml
+
+# Spark local output directories
+output_local/
+output_hdfs/
+
+# macOS metadata
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.iml

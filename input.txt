@@ -1,0 +1,10 @@
+Hello World Hello Spark
+Spark is a fast and general purpose distributed computing framework
+Apache Spark runs on Hadoop YARN or in standalone mode
+Hello from Distributed Systems Lab CS432
+Spark uses in memory computation for faster processing
+MapReduce is the core programming model in Spark
+Hadoop provides the distributed file system HDFS
+Spark WordCount counts the frequency of each word in a file
+Hello World this is a test of the WordCount program
+Distributed Systems are systems where components run on multiple machines
